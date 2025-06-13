@@ -39,7 +39,7 @@ A: All logs are sent to your Logfire project and visible in their web dashboard.
 
 ## 📚 Learn More
 Read our companion article:
-🔗 What Is Logfire and Why Use It for LLM Apps?
+[🔗 What Is Logfire and Why Use It for LLM Apps?](https://o3aistack.com/2025/06/11/what-is-logfire-and-why-use-it-for-llm-apps/)
 
 Explore Logfire documentation:
 🔗 https://docs.logfire.dev
